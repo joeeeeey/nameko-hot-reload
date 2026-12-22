@@ -25,7 +25,7 @@ setup(
     author_email='joeeey9303@gmail.com',
     maintainer='Joey.Jiang',
     maintainer_email='joeeey9303@gmail.com',
-    license='Apache License 2.0',
+    license='LicenseRef-MITNC-1.0',
     long_description=(
         'https://github.com/joeeeeey/nameko_hot_reload'
     ),
