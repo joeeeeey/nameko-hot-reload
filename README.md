@@ -27,3 +27,7 @@ AUTORELOAD: true
 ```
 
 And instead of running your service with the `nameko run` command, use `nameko_hot_reload run`.
+
+## License
+
+This project is licensed under MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
